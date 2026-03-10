@@ -74,8 +74,8 @@ class _SplashScreenUIState extends State<SplashScreenUI> {
                 boxShadow: [
                   BoxShadow(
                     // สีเงา (ใช้สีดำจางๆ เพื่อความนุ่มนวล)
-                    color: Colors.black.withOpacity(
-                        0.4), // เพิ่มความเข้มเงาเล็กน้อยเพื่อให้รับกับพื้นหลังใหม่
+                    color: Colors.black.withValues(
+                        alpha: 0.4), // เพิ่มความเข้มเงาเล็กน้อยเพื่อให้รับกับพื้นหลังใหม่
                     // ระดับความฟุ้งของเงา
                     blurRadius: 40, // เพิ่มความฟุ้ง
                     // ระดับการกระจายของเงา
@@ -112,7 +112,7 @@ class _SplashScreenUIState extends State<SplashScreenUI> {
                 shadows: [
                   Shadow(
                     color: Colors.black
-                        .withOpacity(0.5), // เพิ่มความเข้มเงาตัวอักษร
+                        .withValues(alpha: 0.5), // เพิ่มความเข้มเงาตัวอักษร
                     blurRadius: 10,
                     offset: const Offset(0, 4),
                   ),
@@ -133,7 +133,7 @@ class _SplashScreenUIState extends State<SplashScreenUI> {
                 // ใส่เงาบางๆ ให้สอดคล้องกัน
                 shadows: [
                   Shadow(
-                    color: Colors.black.withOpacity(0.4),
+                    color: Colors.black.withValues(alpha: 0.4),
                     blurRadius: 5,
                     offset: const Offset(0, 2),
                   ),

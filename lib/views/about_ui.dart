@@ -17,9 +17,9 @@ class _AboutUIState extends State<AboutUI> {
   final Color myTextColorMain =
       const Color.fromARGB(255, 255, 255, 255); // สีข้อความหลัก (เช่น หัวข้อ)
   final Color myTextColorSub =
-      Color.fromARGB(255, 255, 255, 255); // สีข้อความรอง (เช่น ข้อมูล)
+      const Color.fromARGB(255, 255, 255, 255); // สีข้อความรอง (เช่น ข้อมูล)
   final Color myAccentColor =
-      Color.fromARGB(255, 93, 74, 96); // สีเน้น (เช่น ขอบรูปโปรไฟล์, ข้อมูลบางส่วน)
+      const Color.fromARGB(255, 93, 74, 96); // สีเน้น (เช่น ขอบรูปโปรไฟล์, ข้อมูลบางส่วน)
 
   @override
   Widget build(BuildContext context) {
@@ -90,10 +90,10 @@ class _AboutUIState extends State<AboutUI> {
                         height: 150,
                         decoration: BoxDecoration(
                           color: Colors.white
-                              .withOpacity(0.5), // สีขาวโปร่งแสงจางๆ
+                              .withValues(alpha: 0.5), // สีขาวโปร่งแสงจางๆ
                           borderRadius: BorderRadius.circular(40),
                           border: Border.all(
-                              color: myTextColorSub.withOpacity(0.1),
+                              color: myTextColorSub.withValues(alpha: 0.1),
                               width: 1.0),
                         ),
                         child: Padding(
@@ -104,7 +104,7 @@ class _AboutUIState extends State<AboutUI> {
                             errorBuilder: (context, error, stackTrace) => Icon(
                                 Icons.business_rounded,
                                 size: 50,
-                                color: myTextColorSub.withOpacity(0.3)),
+                                color: myTextColorSub.withValues(alpha: 0.3)),
                           ),
                         ),
                       ),
@@ -115,7 +115,7 @@ class _AboutUIState extends State<AboutUI> {
                         style: GoogleFonts.kanit(
                           fontSize: 20,
                           color: const Color.fromARGB(255, 46, 46, 46)
-                              .withOpacity(0.7), // ใช้สีเทาอ่อนจางๆ
+                              .withValues(alpha: 0.7), // ใช้สีเทาอ่อนจางๆ
                         ),
                       ),
                       const SizedBox(height: 30),
@@ -127,7 +127,7 @@ class _AboutUIState extends State<AboutUI> {
                         decoration: BoxDecoration(
                           shape: BoxShape.circle,
                           border: Border.all(
-                              color: Colors.white.withOpacity(0.1), width: 1.0),
+                              color: Colors.white.withValues(alpha: 0.1), width: 1.0),
                         ),
                         child: ClipOval(
                           child: BackdropFilter(
@@ -136,7 +136,7 @@ class _AboutUIState extends State<AboutUI> {
                                 sigmaY: 5.0), // สร้างเอฟเฟกต์กระจกฝ้า
                             child: Container(
                               color: Colors.white
-                                  .withOpacity(0.05), // สีขาวโปร่งแสงจางๆ
+                                  .withValues(alpha: 0.05), // สีขาวโปร่งแสงจางๆ
                               child: Padding(
                                 padding: const EdgeInsets.all(
                                     6.0), // Padding เพื่อให้รูปภาพมีระยะห่างจากขอบ
@@ -165,9 +165,9 @@ class _AboutUIState extends State<AboutUI> {
                       _buildSimpleInfo('รหัสนักศึกษา', '6619410008',
                           myAccentColor), // ใช้สีเน้น
                       _buildSimpleInfo('ชื่อ-สกุลนักศึกษา',
-                          'นางสาว กัญญาพัชร วิมลสลิล', Color.fromARGB(255, 93, 74, 96)),
+                          'นางสาว กัญญาพัชร วิมลสลิล', const Color.fromARGB(255, 93, 74, 96)),
                       _buildSimpleInfo('อีเมล์นักศึกษา',
-                          's6619410008@sau.ac.th', Color.fromARGB(255, 93, 74, 96)),
+                          's6619410008@sau.ac.th', const Color.fromARGB(255, 93, 74, 96)),
                       _buildSimpleInfo('ชื่อสาขาวิชา', 'วิศวกรรมคอมพิวเตอร์',
                           myAccentColor), // ใช้สีเน้น
                       _buildSimpleInfo('ชื่อคณะ', 'คณะวิศวกรรมศาสตร์',
@@ -196,7 +196,7 @@ class _AboutUIState extends State<AboutUI> {
             style: GoogleFonts.inter(
               fontSize: 20,
               fontWeight: FontWeight.w500,
-              color: const Color.fromARGB(255, 255, 255, 255).withOpacity(0.7), // ใช้สีขาวจางๆ
+              color: const Color.fromARGB(255, 255, 255, 255).withValues(alpha: 0.7), // ใช้สีขาวจางๆ
             ),
           ),
           const SizedBox(height: 8),

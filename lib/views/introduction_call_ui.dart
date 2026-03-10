@@ -12,10 +12,10 @@ class IntroductionCallUI extends StatefulWidget {
 
 class _IntroductionCallUIState extends State<IntroductionCallUI> {
   // --- โทนสีที่สอดคล้องกับ SplashScreen และ About ---
-  final Color myBackgroundColor = Color.fromARGB(255, 156, 93, 218); // สีพื้นหลังเดี่ยว
+  final Color myBackgroundColor = const Color.fromARGB(255, 156, 93, 218); // สีพื้นหลังเดี่ยว
   final Color myMainTextColor = const Color.fromARGB(255, 255, 255, 255); // สีข้อความหลัก
   final Color mySubTextColor = const Color.fromARGB(255, 230, 198, 251); // สีข้อความรอง และ ปุ่ม
-  final Color myShadowColor = Colors.black.withOpacity(0.3); // สีเงาจางๆ
+  final Color myShadowColor = Colors.black.withValues(alpha: 0.3); // สีเงาจางๆ
 
   @override
   Widget build(BuildContext context) {
@@ -95,7 +95,7 @@ class _IntroductionCallUIState extends State<IntroductionCallUI> {
           // --- ปรับ DotsDecorator ให้สมดุล ---
           dotsDecorator: DotsDecorator(
             size: const Size(8.0, 8.0),
-            color: mySubTextColor.withOpacity(0.4), // ใช้สี SubText ที่จางลง
+            color: mySubTextColor.withValues(alpha: 0.4), // ใช้สี SubText ที่จางลง
             activeSize: const Size(22.0, 8.0),
             activeColor: myMainTextColor, // ใช้สี MainText เป็นสี Active
             activeShape: const RoundedRectangleBorder(
@@ -124,7 +124,7 @@ class _IntroductionCallUIState extends State<IntroductionCallUI> {
             borderRadius: BorderRadius.circular(25),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withOpacity(0.4), // เงาเข้มขึ้นเล็กน้อย
+                color: Colors.black.withValues(alpha: 0.4), // เงาเข้มขึ้นเล็กน้อย
                 blurRadius: 20, // ฟุ้งกว้างขึ้น
                 spreadRadius: 2, // กระจายเงา
                 offset: const Offset(0, 8), // เลื่อนเงาลงด้านล่าง
@@ -141,11 +141,11 @@ class _IntroductionCallUIState extends State<IntroductionCallUI> {
               errorBuilder: (c, e, s) => Container(
                 width: double.infinity,
                 height: 260,
-                color: Colors.white.withOpacity(0.05),
+                color: Colors.white.withValues(alpha: 0.05),
                 child: Icon(
                   Icons.contact_phone,
                   size: 120,
-                  color: mySubTextColor.withOpacity(0.3),
+                  color: mySubTextColor.withValues(alpha: 0.3),
                 ),
               ),
             ),
@@ -167,7 +167,7 @@ class _IntroductionCallUIState extends State<IntroductionCallUI> {
         // --- ปรับสไตล์ข้อความ Body (เพิ่มเงาจางๆ) ---
         bodyTextStyle: GoogleFonts.inter(
           fontSize: 18,
-          color: Colors.white.withOpacity(0.8),
+          color: Colors.white.withValues(alpha: 0.8),
           fontWeight: FontWeight.w300,
           shadows: [
             Shadow(
